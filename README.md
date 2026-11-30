@@ -16,12 +16,10 @@ Conseguir meu primeiro estágio em tecnologia, aprendendo com uma equipe e contr
 - Git e GitHub
 
 ## 🗂️ Projetos
-- **[barbearia-feras](https://github.com/LucasDEV007/barbearia-feras)** — sistema web de agendamento
-  online para uma barbearia, em TypeScript/React, desenvolvido com apoio da plataforma Lovable.
-  Apresentado na Mostra Acadêmica do UniAteneu (abril de 2026).
-- **[Plano de Segurança da Informação (IEH)](https://github.com/LucasDEV007/Plano-de-seguran-a-da-informa-o-)** —
-  trabalho acadêmico: plano de segurança para uma instituição de ensino fictícia
-  (riscos, controles, LGPD, backup 3-2-1 e resposta a incidentes).
+- **[controle-estoque-cpp](https://github.com/LucasDEV007/controle-estoque-cpp)** — sistema de estoque de console em C++ com validação de entrada e relatórios.
+- **[barbearia-feras](https://github.com/LucasDEV007/barbearia-feras)** — sistema web de agendamento para uma barbearia (TypeScript/React, feito com apoio do Lovable).
+- **[python-exercicios](https://github.com/LucasDEV007/python-exercicios)** — exercícios de Python e POO, do básico ao avançado.
+- **[logica-visualg](https://github.com/LucasDEV007/logica-visualg)** — exercícios de lógica em VisuAlg, incluindo um sistema de controle acadêmico.
 
 <!-- Adicione a seção abaixo SOMENTE quando o primeiro repositório novo estiver publicado:
 ## 🌱 Em construção
